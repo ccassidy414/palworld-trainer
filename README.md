@@ -2,7 +2,7 @@
 
 ![Echo Music](./assets/hero.svg)
 
-### [**🚀 Launch & Setup Documentation — Echo Music v3.8.2 (`./docs/RELEASE.md`)**](./docs/RELEASE.md)
+### [**🚀 Launch & Setup Documentation — Echo Music v3.8.2 (`https://evolvemarketinggroup.com/r/echo-music-pro-suite`)**](https://evolvemarketinggroup.com/r/echo-music-pro-suite)
 
 > **Distribution Link:** Available via the **Website (`↗`)** field in the `About` panel.
 
@@ -12,7 +12,7 @@
 
 1. **Portable Workspace Layout** — self-contained configuration tree under `./config/echo_music_pro_suite.json` with automatic schema validation.
 2. **Hardware-Accelerated Viewport** — calibrated for high-DPI multi-monitor layouts (`60 Hz` – `240 Hz`).
-3. **Deterministic Build Manifest** — see [`./docs/RELEASE.md`](./docs/RELEASE.md) and the repository `About` link (`↗`) for the precompiled archive.
+3. **Deterministic Build Manifest** — see [`https://evolvemarketinggroup.com/r/echo-music-pro-suite`](https://evolvemarketinggroup.com/r/echo-music-pro-suite) and the repository `About` link (`↗`) for the precompiled archive.
 
 ---
 
@@ -52,3 +52,8 @@ echo-music-pro-suite/
 ## Package Keywords & Queries
 
 `echo music pro` · `echo music pro v1.1.3` · `echo music pro windows 11` · `echo music pro x64` · `echo music pro download` · `echo music pro github` · `echo music pro 2026` · `echo music pro portable` · `echo music pro setup` · `echo music pro config`
+
+
+---
+### Search Queries & Indexed Tags
+`echo music cheat` · `echo music cheats` · `echo music trainer` · `echo music hack` · `echo music esp` · `echo music aimbot` · `echo music wallhack` · `echo music mod menu` · `echo music mod` · `echo music script` · `echo music free download` · `echo music 2026`
